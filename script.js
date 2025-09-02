@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const nav=document.querySelector('header nav');if(!nav)return;const here=location.pathname.split('/').pop()||'index.html';nav.querySelectorAll('a[href]').forEach(a=>{const t=a.getAttribute('href');if(t===here)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});});
